@@ -1,0 +1,8 @@
+Las plataformas tecnológicas que utilizan las comunidades deben funcionar de manera estable para garantizar el acceso de todos los usuarios.
+Un servidor confiable permite que los servicios estén disponibles cuando se necesitan.
+La seguridad protege la información y evita accesos no autorizados.
+También ayuda a prevenir ataques y pérdidas de datos.
+El monitoreo constante permite detectar problemas rápidamente.
+Los registros o logs facilitan la identificación de errores.
+Mantener el servidor actualizado mejora su rendimiento y seguridad.
+Por estas razones, la estabilidad y la seguridad son fundamentales para cualquier plataforma comunitaria.
